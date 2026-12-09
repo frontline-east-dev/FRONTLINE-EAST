@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>FRONTLINE: EAST</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="labels"></div>
+<div id="hud" class="hidden">
+  <header id="top">
+    <div class="logo">FRONTLINE<span>:EAST</span></div>
+    <div class="res" id="r-gold">ЗОЛОТО <b>0</b></div>
+    <div class="res" id="r-ind">ПРОМ. <b>0</b></div>
+    <div class="res" id="r-sup">СНАБЖ. <b>0</b></div>
+    <div class="res" id="r-day">ДЕНЬ <b>0</b>/180</div>
+    <div class="res" id="r-score">ОЧКИ <b>0</b> : <b class="en">0</b></div>
+    <div class="ctl"><button data-sp="0">II</button><button data-sp="1">x1</button><button data-sp="2">x2</button><button data-sp="4">x4</button><button id="bSave">Сохранить игру</button><button id="bLoad">Загрузить игру</button><button id="bMenu">Меню</button></div>
+  </header>
+  <aside id="panel"></aside>
+  <footer id="journal"></footer>
+</div>
+<div id="menu"><div class="mbox">
+  <h1>FRONTLINE<span>:EAST</span></h1>
+  <p class="sub">Стратегия командного центра · вымышленный регион</p>
+  <div id="m-main" class="scr"><button id="bNew">Новая игра</button><button id="bCont">Продолжить игру</button><button id="bSet">Настройки графики</button></div>
+  <div id="m-side" class="scr hidden"><h3>Выбор стороны</h3><button data-side="ua" class="ua">Украина</button><button data-side="ru" class="ru">Россия</button><button class="back">Назад</button></div>
+  <div id="m-set" class="scr hidden"><h3>Графика</h3><button data-g="low">Низкая</button><button data-g="med">Средняя</button><button data-g="high">Высокая</button><button class="back">Назад</button></div>
+</div></div>
+<div id="modal" class="hidden"></div>
+<div id="dlg" class="hidden"></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
